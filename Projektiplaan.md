@@ -2,9 +2,10 @@
 
 * Spring Boot
 * MySQL
-* HTML ja Javascript
-* jQuery
-* Bootstrap
+* HTML
+** Bootstrap (CSS)
+* Javascript
+** jQuery
 
 ## Meeskonna rollid
 
