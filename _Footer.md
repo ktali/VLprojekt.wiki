@@ -1,0 +1,1 @@
+_[tagasi koju](https://github.com/TaliKert/VLprojekt/wiki/Home)_
