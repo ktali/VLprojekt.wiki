@@ -3,9 +3,9 @@
 * Spring Boot
 * MySQL
 * HTML
-** Bootstrap (CSS)
+ * Bootstrap (CSS)
 * Javascript
-** jQuery
+ * jQuery
 
 ## Meeskonna rollid
 
