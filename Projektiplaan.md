@@ -1,14 +1,19 @@
 ## Kasutatavad tehnoloogiad
 
+**Back end**
+* Java
 * Spring Boot
 * MySQL
+
+**Front end**
 * HTML
- * Bootstrap (CSS)
+* Bootstrap
 * Javascript
- * jQuery
+* jQuery
 
 ## Meeskonna rollid
+### Vastutusalad
+* "Projektijuht", back-end – Kert
+* front-end – Karl, Magnar
 
-"Projektijuht" - Kert
-
-Jaotame töö funktsionaalsuste kaupa 
+Töö on plaanis jaotada funktsionaalsuste kaupa, et igaüks saaks võimaluse kokku puutuda kasututatavate tehnoloogiatega ning projekti käigus võimalikult palju õppida.
