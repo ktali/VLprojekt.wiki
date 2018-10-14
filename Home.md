@@ -6,7 +6,7 @@
 ### **Etapid**
 * 1. [etapp](https://github.com/TaliKert/VLprojekt/wiki/1.-etapp)
 * 2. [etapp](https://github.com/TaliKert/VLprojekt/wiki/2.-etapp)
-* 3. etapp
+* 3. [etapp](https://github.com/TaliKert/VLprojekt/wiki/3.-etapp)
 * 4. etapp
 * 5. etapp
 * 6. etapp
