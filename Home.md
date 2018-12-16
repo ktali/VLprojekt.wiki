@@ -10,4 +10,4 @@
 * 4. [etapp](https://github.com/TaliKert/VLprojekt/wiki/4.-etapp)
 * 5. [etapp](https://github.com/TaliKert/VLprojekt/wiki/5.-etapp)
 * 6. [etapp](https://github.com/TaliKert/VLprojekt/wiki/6.-etapp)
-* 7. etapp
+* 7. [etapp](https://github.com/TaliKert/VLprojekt/wiki/7.-etapp)
